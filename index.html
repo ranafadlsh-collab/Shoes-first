@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="chos.css">
+    <script src="chose.js" defer></script>
+     <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css"
+    />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><h2>SOLE<span>X</span></h2></div>
+
+            <div>
+                <ul class="list">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Shop</a></li>
+                    <li><a href="#">Men</a></li>
+                    <li><a href="#">Women</a></li>
+                    <li><a href="#">Kids</a></li>
+                    <li id="dropdown-btn"><a href="#">Brands<i class="fa-solid fa-caret-down"></i> </a>
+                  
+                      <ul id="dropdown-items">
+                      <li><a href="">Nike</a></li>
+                       <li><a href="">Adidas</a></li>
+                        <li><a href="">Puma</a></li>
+                         <li><a href="">Jordan</a></li>
+                    </ul>
+                    
+                    </li>
+                    <li class="v"><a href="#">Sale</a></li>
+                </ul>
+            </div>
+
+            <div class="icons">
+                
+                <form action="" >
+                  <input type="text" placeholder="ابحث عن افضل الاحذية...">
+                </form>
+                <i class="fa-solid fa-magnifying-glass" id="fo"></i>
+                <a href="#" class="nav-wishlist">
+                <i class="fa-regular fa-heart" class="nav-wishlist" id="h"></i>
+                <span id="wishlistCount">1</span>
+                </a>
+            
+                <i class="fa-solid fa-moon" id="mode"></i>
+                <i class="fa-solid fa-arrow-right-to-bracket" id="showModal"></i>
+               
+            </div> 
+        </nav>
+
+
+ <section class="hero">
+
+ <!-- Demo styles -->
+    <style>
+      html,
+      body {
+        position: relative;
+        height: 100%;
+      }
+
+      body {
+      
+        font-family:
+          Helvetica Neue,
+          Helvetica,
+          Arial,
+          sans-serif;
+        font-size: 14px;
+    
+        margin: 0;
+        padding: 0;
+      }
+
+      .swiper {
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+
+      }
+
+      .swiper-slide {
+        text-align: center;
+        font-size: 18px;
+        background: #444;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+      }
+
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: relative;
+
+      }
+      .content{
+       
+        position: absolute;
+        text-align: left;
+      left: 0;
+      }
+      .vpn{
+         position: absolute;
+         right: 30px;
+         bottom: 20px;
+
+
+      }
+    </style>
+  
+
+  <body>
+    
+    <!-- Swiper -->
+    <div class="swiper mySwiper">
+
+      <div class="swiper-wrapper">
+        
+        <div class="swiper-slide"><img src="gh.png" alt="">
+    
+            <div class="content">
+                <h1>Step Into <br>Greatness</h1>
+                <p>Discover authentic branded shoes for every step of your journey.</p>
+
+                <div class="btns">
+                    <a class="bb " href="#">Shop Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    <a class="dd button-28" href="#">Explore Brands</a>
+                </div>
+            </div>
+             <div class="vpn">
+                    <h6>New Arrivals</h6>
+                    <h5>Nike Air Jordan 1</h5>
+                </div>
+          </div>
+        <div class="swiper-slide"><img src="Moody 574 Sneakers on Rocky Ledge.png" alt="">
+         <div class="content">
+                <h1>Step Into <br>Greatness</h1>
+                <p>Discover authentic branded shoes for every step of your journey.</p>
+
+                <div class="btns">
+                    <a class="bb " href="#">Shop Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    <a class="dd button-28" href="#">Explore Brands</a>
+                </div>
+          
+            </div>
+          <div class="vpn">
+                    <h6>New Arrivals</h6>
+                    <h5>Nike Air Jordan 1</h5>
+                </div>
+          </div>
+        <div class="swiper-slide"><img src="Red Adidas Sneakers on Wet Rock.png" alt="">
+         <div class="content">
+                <h1>Step Into <br>Greatness</h1>
+                <p>Discover authentic branded shoes for every step of your journey.</p>
+
+                <div class="btns">
+                    <a class="bb " href="#">Shop Now <i class="fa-solid fa-arrow-right-long"></i></a>
+                    <a class="dd button-28" href="#">Explore Brands</a>
+                </div>
+          
+            </div>
+          <div class="vpn">
+                    <h6>New Arrivals</h6>
+                    <h5>Nike Air Jordan 1</h5>
+                </div>
+  
+        </div>
+        
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+
+    <!-- Initialize Swiper -->
+    <script>
+      var swiper = new Swiper('.mySwiper', {
+        pagination: {
+          el: '.swiper-pagination',
+        },
+      });
+    </script>
+        </section>
+    </header>
+<main> 
+   <section class="section1">
+    <div class="tap1">
+     <h3>Top Brands</h3>
+    <img src="Nike Logo PNG 1.png" height="80px" alt="">
+    <img src="Descargar Logo Adidas color negro Png 1.png" height="80px" alt="">
+    <img  src="Puma logo, sports brand, emblem, footwear, sportswear, transparent PNG image 1.png" height="80px" alt="">
+     <img src="download (6) 1.png" height="80px" alt="">
+     <img src="CONVERSE 1.png" height="80px" alt="">
+     <img src="Search results for 1.png" height="80px" alt="">
+     <a  href="#" class="view-all">View all ></a>
+</div>
+   </section>    
+
+<section class="section2">
+ <div>
+  
+     <div>
+    <h3>Shop By Category</h3>
+  </div>
+  
+<div class="choses">
+  <div class="card">
+    <img src="Puma Club II Era 397447-07 Z 188_40 PLN _ FLEXDOG 1.png" height="100px" alt="">
+    <p>Running</p>
+    </div>
+  <div class="card">
+    <img src="download (9) 1.png" height="100px" alt="">
+    <p>Lifestyle</p>
+  </div>
+  <div class="card">
+    <img src="Cart_ Nike Store_ 1.png" height="100px" alt="">
+    <p>Basketball</p>
+  </div>
+  <div class="card">
+    <img src="Nike Air Force 1 '07 Women's Shoes 1.png" height="100px" alt="">
+    <p>Training</p>
+  </div>
+  <div class="card">
+    <img src="Casual sneakers👟 1.png" height="100px" alt="">
+    <p>Sneakers</p>
+  </div>
+  <div class="card">
+    <img src="download (6) 2.png" height="100px" alt="">
+    <p>Sneakers</p>
+  </div>
+  <div class="card">
+    <img src="Timberland® Boots, Shoes, Clothing and Accessories _ Timberland US _ Timberland 1.png" height="100px" alt="">
+    <p>Boots</p>
+  </div>
+ </div>
+</div>
+</section>
+
+<section class="section3">
+
+  <div>
+    <div class="tit3">
+      <h3>Best Sellers</h3>
+      <a href="#" class="view-all">View all</a>
+    </div>
+
+    
+    <div class="boxs">
+      <div>
+        <div class="im">
+          <img src="Cart_ Nike Store_ (1) 1.png" height="250px" alt="">
+        </div>
+        <span class="hear">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+          
+        </span>
+          <div class="box">
+            <h4>Nike Air Force 1 '07</h4>
+            <span>Men's Shoes</span>
+            <div class="bot">
+              <span>$115.00</span>
+              <span class="icon-star"><i class="fa-solid fa-star"></i> 4.8 (2.4k)</span>
+            </div>
+          </div>
+        </div>
+      <div>
+        <div class="im">
+          <img src="download (12) 1.png" height="250px" alt="">
+        </div>
+          <span class="hear">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+        </span>
+      <div class="box">
+        <h4>Nike Air Force 1 '07</h4>
+        <span>Men's Shoes</span>
+        <div class="bot">
+          <span>$115.00</span>
+          <span class="icon-star"><i class="fa-solid fa-star"></i> 4.8 (2.4k)</span>
+        </div>
+      </div>
+
+     </div>
+
+      <div>
+        <div class="im">
+        <img src="download (13) 1.png" height="250px" alt="">
+      </div>
+        <span class="hear">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+        </span>
+      <div class="box">
+        <h4>Nike Air Force 1 '07</h4>
+        <span>Men's Shoes</span>
+
+        <div class="bot">
+          <span>$115.00</span>
+          <span class="icon-star"><i class="fa-solid fa-star"></i> 4.8 (2.4k)</span>
+        </div>
+
+          </div>
+      </div>
+
+    <div>
+      <div class="im">
+        <img src="download (14) 1.png" height="250px" alt="">
+      </div>
+     <span class="hear">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+        </span>
+      <div class="box">
+        <h4>Nike Air Force 1 '07</h4>
+        <span>Men's Shoes</span>
+
+        <div class="bot">
+          <span>$115.00</span>
+          <span class="icon-star"><i class="fa-solid fa-star"></i> 4.8 (2.4k)</span>
+        </div>
+
+          </div>
+         </div>
+
+      <div>
+        <div class="im">
+        <img src="download (16) 1.png" height="250px" alt="">
+      </div>
+      <span class="hear">
+          <button class="favorite-btn" aria-label="Add to favorites">
+            <i class="fa-regular fa-heart"></i>
+          </button>
+        </span>
+      <div class="box">
+        <h4>Nike Air Force 1 '07</h4>
+        <span>Men's Shoes</span>
+
+        <div class="bot">
+          <span>$110.00</span>
+          <span class="icon-star"><i class="fa-solid fa-star"></i> 4.8 (2.4k)</span>
+        </div>
+
+          </div>
+
+      </div>
+  </div>
+</section>
+
+<section class="section4">
+<div class="info">
+        <span class="tag">Limited Time Only</span>
+        <h2>Summer Sale</h2>
+        <p>Up to 40% off on selected items</p>
+        <a href="#" class="btn3">Shop the Sale <i class="fa-solid fa-arrow-right"></i></a>
+</div>
+
+
+
+</section>
+<section class="section5">
+
+  <div class="vn">
+
+<div class="item">
+        <i class="fa-solid fa-truck-fast"></i>
+        <div class="ff">
+          <h5>Free Shipping</h5>
+          <p>On orders over $100</p>
+        </div>
+      </div>
+      <div class="item">
+        <i class="fa-solid fa-rotate-left"></i>
+        <div class="ff">
+          <h5>30-Day Returns</h5>
+          <p>Hassle-free returns</p>
+        </div>
+      </div>
+      <div class="item">
+        <i class="fa-solid fa-shield-halved"></i>
+        <div class="ff">
+          <h5>100% Authentic</h5>
+          <p>Genuine branded products</p>
+        </div>
+      </div>
+      <div class="item">
+        <i class="fa-solid fa-lock"></i>
+        <di class="ff">
+          <h5>Secure Payments</h5>
+          <p>Safe & encrypted checkout</p>
+        </div>
+      </div>
+
+  </div>
+    </section>
+
+
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-grid">
+        
+        <div class="footer-col brand-col">
+          <div class="footer-logo">SOLEX</div>
+          <p>Your destination for authentic branded shoes. Quality, style, and comfort — all in one place.</p>
+          <div class="social-links">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h6>Shop</h6>
+          <ul>
+            <li><a href="#">All Shoes</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Kids</a></li>
+            <li><a href="#">Sale</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6>Customer Care</h6>
+          <ul>
+            <li><a href="#">Contact Us</a></li>
+            <li><a href="#">Shipping Info</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Size Guide</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h6>Company</h6>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Store Locator</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col newsletter-col">
+          <h6>Newsletter</h6>
+          <p>Get updates on new arrivals, exclusive offers and more.</p>
+          <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email">
+            <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2024 Solex. All Rights Reserved.</p>
+        <div class="legal-links">
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Privacy Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</main>
+
+<div class="overlay">
+  <div id="modelContent">
+    <form action="" id="form";>
+      <div class="nn">
+        <h1>Login</h1>
+        <i class="fa-solid fa-xmark" id="closeBtn"></i>
+      </div>
+      <div class="v">
+        <label for="">Username</label>
+      <input type="text" placeholder="enter your username">
+      </div>
+
+     <div class="v"> <label for="">Password</label>
+      <input type="password" placeholder="enter your password">
+      <span id="eyeIcon"><i id="eye" class="fa-regular fa-eye"></i></span>
+    </div>
+      <BUtton>Login</BUtton>
+    </form>
+  </div>
+</div>
+<button id="top1"><i class="fa-solid fa-arrow-up-long"></i></button>
+ <h1 id="timer"></h1>
+</body>
+</html>
